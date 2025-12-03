@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Purpose - Cyber Security Awareness</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Purpose of Cyber Security Awareness</h1>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="purpose.html"><i class="fas fa-bullseye"></i> Purpose</a>
+          </li>
+          <li>
+            <a href="features.html"><i class="fas fa-star"></i> Features</a>
+          </li>
+          <li>
+            <a href="components.html"><i class="fas fa-cogs"></i> Components</a>
+          </li>
+          <li>
+            <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Floating Notes Sidebar -->
+    <div class="floating-notes">
+      <h3>💡 Quick Tips</h3>
+      <ul>
+        <li>🛡️ Stay alert online and protect your personal info.</li>
+        <li>🔑 Use strong, unique passwords for each account.</li>
+        <li>📧 Don’t click on suspicious links or attachments.</li>
+        <li>💻 Keep your devices updated.</li>
+        <li>🌐 Use VPN on public Wi-Fi.</li>
+      </ul>
+    </div>
+
+    <main>
+      <section class="notes">
+        <h2>💡 Remember</h2>
+        <ul>
+          <li>🎯 Cyber security protects your online identity and data.</li>
+          <li>🛡️ Being aware prevents you from falling into cyber traps.</li>
+          <li>
+            👨‍💻 Safe habits today make you a smart digital citizen tomorrow.
+          </li>
+          <li>
+            📚 Learning cyber security opens opportunities for future careers.
+          </li>
+          <li>💡 Awareness is your first line of defense!</li>
+        </ul>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <i class="fas fa-user-shield fa-3x"></i>
+          <h3>Protect Personal Data</h3>
+          <p>
+            Learn to safeguard your personal information from hackers and
+            phishing attacks.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-bug fa-3x"></i>
+          <h3>Prevent Cyber Threats</h3>
+          <p>
+            Understand malware, ransomware, and other online threats and how to
+            avoid them.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-brain fa-3x"></i>
+          <h3>Develop Awareness</h3>
+          <p>
+            Build safe online habits and critical thinking skills for digital
+            safety.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-graduation-cap fa-3x"></i>
+          <h3>Career Preparation</h3>
+          <p>
+            Gain knowledge valuable for future careers in IT and cyber security.
+          </p>
+        </div>
+      </section>
+      <section class="dos-donts">
+        <h2>Do's and Don'ts of Cyber Security</h2>
+        <div class="lists-container">
+          <div class="dos">
+            <h3>Do's</h3>
+            <ul>
+              <li>Use strong and unique passwords for each account.</li>
+              <li>Enable two-factor authentication wherever possible.</li>
+              <li>Keep your software and operating system updated.</li>
+              <li>Back up your important data regularly.</li>
+              <li>Verify links and emails before clicking.</li>
+            </ul>
+          </div>
+          <div class="donts">
+            <h3>Don'ts</h3>
+            <ul>
+              <li>Don't share your passwords with anyone.</li>
+              <li>Don't click on suspicious links or attachments.</li>
+              <li>
+                Don't use public Wi-Fi for sensitive transactions without VPN.
+              </li>
+              <li>Don't ignore software update notifications.</li>
+              <li>Don't reuse passwords across multiple accounts.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Cyber Security Awareness | Made for Students</p>
+    </footer>
+    <script>
+      window.addEventListener("scroll", function () {
+        const footer = document.querySelector("footer");
+        // Check if user scrolled near the bottom (100px from bottom)
+        if (
+          window.innerHeight + window.scrollY >=
+          document.body.offsetHeight - 100
+        ) {
+          footer.classList.add("show");
+        } else {
+          footer.classList.remove("show");
+        }
+      });
+    </script>
+  </body>
+</html>

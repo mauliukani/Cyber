@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Features - Cyber Security Awareness</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Features of This Website</h1>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="purpose.html"><i class="fas fa-bullseye"></i> Purpose</a>
+          </li>
+          <li>
+            <a href="features.html"><i class="fas fa-star"></i> Features</a>
+          </li>
+          <li>
+            <a href="components.html"><i class="fas fa-cogs"></i> Components</a>
+          </li>
+          <li>
+            <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="notes">
+        <h2>💡 Did You Know?</h2>
+        <ul>
+          <li>⭐ This website gives interactive content for easy learning.</li>
+          <li>📝 You can test your knowledge with fun quizzes.</li>
+          <li>💡 Safety tips are designed to be simple and actionable.</li>
+          <li>🖥️ Learn about different cyber threats with examples.</li>
+          <li>🌟 Navigation is student-friendly for easy access to content.</li>
+        </ul>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <i class="fas fa-book fa-3x"></i>
+          <h3>Informative Content</h3>
+          <p>
+            Understand cyber threats through detailed explanations and examples.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-lightbulb fa-3x"></i>
+          <h3>Safety Tips</h3>
+          <p>
+            Learn practical tips to stay safe online in daily digital
+            activities.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-gamepad fa-3x"></i>
+          <h3>Interactive Quizzes</h3>
+          <p>Test your knowledge with fun and engaging quizzes.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-users fa-3x"></i>
+          <h3>Student Friendly</h3>
+          <p>
+            Simple design and navigation suitable for students of all levels.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Cyber Security Awareness | Made for Students</p>
+    </footer>
+    <script>
+      window.addEventListener("scroll", function () {
+        const footer = document.querySelector("footer");
+        // Check if user scrolled near the bottom (100px from bottom)
+        if (
+          window.innerHeight + window.scrollY >=
+          document.body.offsetHeight - 100
+        ) {
+          footer.classList.add("show");
+        } else {
+          footer.classList.remove("show");
+        }
+      });
+    </script>
+  </body>
+</html>

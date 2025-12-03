@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Security Awareness</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Cyber Security Awareness</h1>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="purpose.html"><i class="fas fa-bullseye"></i> Purpose</a>
+          </li>
+          <li>
+            <a href="features.html"><i class="fas fa-star"></i> Features</a>
+          </li>
+          <li>
+            <a href="components.html"><i class="fas fa-cogs"></i> Components</a>
+          </li>
+          <li>
+            <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="notes">
+        <h2>💡 Quick Tips</h2>
+        <ul>
+          <li>🛡️ Stay alert online and protect your personal info.</li>
+          <li>🔑 Always use strong passwords for all your accounts.</li>
+          <li>📧 Don’t click on suspicious links or attachments in emails.</li>
+          <li>💻 Keep your devices updated with the latest software.</li>
+          <li>🌐 Use secure Wi-Fi and consider a VPN for public networks.</li>
+        </ul>
+      </section>
+
+      <section class="hero">
+        <img
+          src="https://images.unsplash.com/photo-1556157382-97eda2d62296?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8Y3liZXIlMjBzZWN1cml0eXx8MHx8fHwxNjk2NTA2MzI3&ixlib=rb-4.0.3&q=80&w=1080"
+          alt="Cyber Security Image"
+        />
+        <div class="hero-text">
+          <h2>Learn, Protect, and Stay Safe Online</h2>
+          <p>
+            Interactive resources for students to understand cyber threats and
+            develop safe online habits.
+          </p>
+        </div>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <i class="fas fa-shield-alt fa-3x"></i>
+          <h3>Secure Your Data</h3>
+          <p>
+            Learn how to protect your personal information from cyber attacks.
+          </p>
+        </div>
+        <div class="card">
+          <i class="fas fa-user-secret fa-3x"></i>
+          <h3>Understand Threats</h3>
+          <p>Recognize phishing, malware, and other common online threats.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-brain fa-3x"></i>
+          <h3>Boost Awareness</h3>
+          <p>
+            Develop safe digital habits and critical thinking skills for online
+            safety.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Cyber Security Awareness | Made for Students</p>
+    </footer>
+    <script>
+      window.addEventListener("scroll", function () {
+        const footer = document.querySelector("footer");
+        // Check if user scrolled near the bottom (100px from bottom)
+        if (
+          window.innerHeight + window.scrollY >=
+          document.body.offsetHeight - 100
+        ) {
+          footer.classList.add("show");
+        } else {
+          footer.classList.remove("show");
+        }
+      });
+    </script>
+  </body>
+</html>
